@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Weather App</h1>
+    <div class="innerContainer">
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+    </div>
+    <ul id="weatherResult">
+      <li id="city"><span class="icon"><img src="./cityscape.png"></span>City</li>
+       <li id="temp"><span class="icon"><img src="./celsius.png"></span>Temparature</li>
+        <li id="wind"><span class="icon"><img src="./wind-farm.png"></span>WindSpeed</li>
+         <li id="weather"><span class="icon"><img src="./rain.png"></span>Weather</li>
+          <li id="humidity"><span class="icon"><img src="./humidity.png"></span>Humidity</li>
+    </ul>
+  
+
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
